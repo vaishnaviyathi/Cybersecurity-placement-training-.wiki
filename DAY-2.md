@@ -1,0 +1,6 @@
+DAY-2 - BURP SUITE
+![WhatsApp Image 2024-07-20 at 8 39 30 PM](https://github.com/user-attachments/assets/ed2698dc-e0c9-40fd-8082-86d4570c6af7)
+![WhatsApp Image 2024-07-20 at 8 39 30 PM (1)](https://github.com/user-attachments/assets/605197e9-b143-4685-9652-3953e807c8b3)
+![WhatsApp Image 2024-07-20 at 8 39 31 PM](https://github.com/user-attachments/assets/9062ebce-5e86-4696-b6ea-3be1542c80e7)
+![WhatsApp Image 2024-07-20 at 8 39 31 PM (1)](https://github.com/user-attachments/assets/750fc706-0484-4a99-8c60-700b51ce65bf)
+Procedure: step 1:Search payload Step 2:copy the payload link Step 3:download the payload from gticlone(terminal) Step 4:Open burpsuit and click the proxy next click open browser Step 5:Go to the test fire.net(altoro mutual)sign in page and enter name,password Step 6:Turn interceptor on in the burpsuit and click login in website Step 7:Burpsuit capture the password and name Step 8:To specify the parameter, Right click the burpsuite page and then click 'send to intruder' Step 9:In intruder page click the captured password and click add$ symbol.Next go to payload select load option and open XSS file(downloaded file)click start attack Step 10:If variation in the length pick any one length and right click the page and go to request browser. Copy the link and search in firefox.
