@@ -7,7 +7,7 @@ Step 1 : Open A Insta Fake ( Public ID) Step 2 : Follow Random people Step 3 : O
 ![WhatsApp Image 2024-08-13 at 6 37 45 PM](https://github.com/user-attachments/assets/0384b1b8-ac8c-4e88-9924-0f787c433266)
 ![WhatsApp Image 2024-08-13 at 6 37 42 PM](https://github.com/user-attachments/assets/4ec4497f-eab5-4db1-9e2b-ed897d2f5385)
 
-
+CAMPHISH
 Step1:-Go to the website and search "git hub camPhish"
 Step2:-copy the link and type the command "git clone
 https://github.com/techchipnet/CamPhish.git"
